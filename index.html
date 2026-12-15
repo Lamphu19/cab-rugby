@@ -230,10 +230,10 @@ footer {
 <script>
 
 // Données à alimenter ultérieurement
-const classement = [];
-const resultats = [];
-const calendrier = [];
-const actualites = [];
+let classement = [];
+let resultats = [];
+let calendrier = [];
+let actualites = [];
 
 // Navigation
 function onglet(id, bouton) {
@@ -363,10 +363,40 @@ function afficherActualites() {
 }
 
 // Initialisation
-afficherClassement();
-afficherMatchs("resultats");
-afficherMatchs("calendrier");
-afficherActualites();
+// Chargement des données réelles
+async function chargerDonnees() {
+  try {
+    const reponse = await fetch(
+      "data.json?t=" + Date.now()
+    );
+
+    if (!reponse.ok) {
+      throw new Error("Erreur HTTP " + reponse.status);
+    }
+
+    const data = await reponse.json();
+
+    classement = data.classement || [];
+    resultats = data.resultats || [];
+    calendrier = data.calendrier || [];
+    actualites = data.actualites || [];
+
+    afficherClassement();
+    afficherMatchs("resultats");
+    afficherMatchs("calendrier");
+    afficherActualites();
+
+    console.log("Données Pro D2 chargées");
+
+  } catch (erreur) {
+    console.error("Erreur de chargement :", erreur);
+    document.querySelector("#classement .vide")?.replaceChildren(
+      document.createTextNode("Impossible de charger les données Pro D2.")
+    );
+  }
+}
+
+chargerDonnees();
 
 </script>
 
