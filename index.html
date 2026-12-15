@@ -1,1 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CA Brive | Pro D2</title>
 
+<style>
+:root {
+  --noir: #171717;
+  --rouge: #c8102e;
+  --gris: #f3f4f6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--gris);
+  color: #222;
+}
+
+header {
+  background: var(--noir);
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+  border-bottom: 5px solid var(--rouge);
+}
+
+header h1 { margin: 0; font-size: 30px; }
+header p { color: #ccc; margin-bottom: 0; }
+
+nav {
+  display: flex;
+  background: #252525;
+  overflow-x: auto;
+}
+
+nav button {
+  flex: 1;
+  min-width: 105px;
+  padding: 17px 8px;
+  border: none;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+nav button.active {
+  background: var(--rouge);
+  font-weight: bold;
+}
+
+main {
+  max-width: 1100px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+section {
+  display: none;
+  background: white;
+  border-radius: 10px;
+  padding: 22px;
+  box-shadow: 0 2px 10px #00000012;
+}
+
+section.active { display: block; }
+
+h2 {
+  margin-top: 0;
+  border-left: 5px solid var(--rouge);
+  padding-left: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px 8px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #252525;
+  color: white;
+}
+
+th:nth-child(2), td:nth-child(2) {
+  text-align: left;
+}
+
+tr.brive {
+  background: #ffe1e5;
+  color: #a00020;
+  font-weight: bold;
+}
+
+.filtre {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin: 10px 0;
+  font-size: 15px;
+}
+
+.match, .news {
+  padding: 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+.match.brive {
+  border-left: 5px solid var(--rouge);
+  background: #fff5f6;
+}
+
+.date {
+  color: #777;
+  font-size: 13px;
+}
+
+.vide {
+  text-align: center;
+  padding: 35px 12px;
+  color: #666;
+}
+
+a { color: var(--rouge); }
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #777;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  header h1 { font-size: 24px; }
+  nav button { font-size: 13px; }
+  section { padding: 14px; }
+  th, td { padding: 9px 4px; font-size: 12px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🏉 CA BRIVE</h1>
+  <p>Classement, résultats, calendrier et actualités</p>
+</header>
+
+<nav aria-label="Navigation principale">
+  <button class="active" onclick="onglet('classement',this)">🏆 Classement</button>
+  <button onclick="onglet('resultats',this)">🏉 Résultats</button>
+  <button onclick="onglet('calendrier',this)">📅 À venir</button>
+  <button onclick="onglet('actualites',this)">📰 Actualités</button>
+</nav>
+
+<main>
+
+<section id="classement" class="active">
+  <h2>Classement Pro D2</h2>
+  <p>Saison 2026-2027</p>
+
+  <div style="overflow-x:auto">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Équipe</th>
+          <th>MJ</th>
+          <th>V</th>
+          <th>N</th>
+          <th>D</th>
+          <th>Pts</th>
+        </tr>
+      </thead>
+      <tbody id="tableClassement"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="resultats">
+  <h2>Derniers résultats Pro D2</h2>
+
+  <label for="filtreResultats">Afficher :</label>
+  <select class="filtre" id="filtreResultats"
+          onchange="afficherMatchs('resultats')">
+    <option value="tous">Tous les matchs</option>
+    <option value="brive">CA Brive uniquement</option>
+  </select>
+
+  <div id="listeResultats"></div>
+</section>
+
+<section id="calendrier">
+  <h2>Prochains matchs Pro D2</h2>
+
+  <label for="filtreCalendrier">Afficher :</label>
+  <select class="filtre" id="filtreCalendrier"
+          onchange="afficherMatchs('calendrier')">
+    <option value="tous">Tous les matchs</option>
+    <option value="brive">CA Brive uniquement</option>
+  </select>
+
+  <div id="listeCalendrier"></div>
+</section>
+
+<section id="actualites">
+  <h2>Actualités du CA Brive</h2>
+  <div id="listeActualites"></div>
+</section>
+
+</main>
+
+<footer>
+  Site non officiel consacré au CA Brive
+  <br>
+  Données sportives à connecter
+</footer>
+
+<script>
+
+// Données à alimenter ultérieurement
+const classement = [];
+const resultats = [];
+const calendrier = [];
+const actualites = [];
+
+// Navigation
+function onglet(id, bouton) {
+  document.querySelectorAll("section").forEach(s => {
+    s.classList.remove("active");
+  });
+
+  document.querySelectorAll("nav button").forEach(b => {
+    b.classList.remove("active");
+  });
+
+  document.getElementById(id).classList.add("active");
+  bouton.classList.add("active");
+}
+
+// Classement
+function afficherClassement() {
+  const tbody = document.getElementById("tableClassement");
+  tbody.replaceChildren();
+
+  if (!classement.length) {
+    const ligne = tbody.insertRow();
+    const cellule = ligne.insertCell();
+    cellule.colSpan = 7;
+    cellule.className = "vide";
+    cellule.textContent = "Classement en attente de connexion aux données officielles.";
+    return;
+  }
+
+  classement.forEach((equipe, index) => {
+    const ligne = tbody.insertRow();
+
+    if (equipe.brive) ligne.className = "brive";
+
+    [
+      index + 1,
+      equipe.nom,
+      equipe.mj,
+      equipe.v,
+      equipe.n,
+      equipe.d,
+      equipe.points
+    ].forEach(valeur => {
+      const cellule = ligne.insertCell();
+      cellule.textContent = valeur;
+    });
+  });
+}
+
+// Résultats et calendrier
+function afficherMatchs(type) {
+  const donnees = type === "resultats" ? resultats : calendrier;
+
+  const filtre = document.getElementById(
+    type === "resultats" ? "filtreResultats" : "filtreCalendrier"
+  ).value;
+
+  const conteneur = document.getElementById(
+    type === "resultats" ? "listeResultats" : "listeCalendrier"
+  );
+
+  conteneur.replaceChildren();
+
+  const matchs = donnees.filter(m =>
+    filtre === "tous" || m.brive
+  );
+
+  if (!matchs.length) {
+    conteneur.innerHTML =
+      '<div class="vide">Aucun match disponible pour le moment.</div>';
+    return;
+  }
+
+  matchs.forEach(m => {
+    const bloc = document.createElement("div");
+    bloc.className = "match" + (m.brive ? " brive" : "");
+
+    const date = document.createElement("div");
+    date.className = "date";
+    date.textContent = m.date;
+
+    const affiche = document.createElement("strong");
+    affiche.textContent =
+      m.domicile + "  " +
+      (m.score || "VS") + "  " +
+      m.exterieur;
+
+    bloc.append(date, affiche);
+    conteneur.appendChild(bloc);
+  });
+}
+
+// Actualités
+function afficherActualites() {
+  const conteneur = document.getElementById("listeActualites");
+  conteneur.replaceChildren();
+
+  if (!actualites.length) {
+    const bloc = document.createElement("div");
+    bloc.className = "vide";
+
+    bloc.append("Le flux d'actualités sera connecté prochainement.");
+
+    const lien = document.createElement("p");
+    lien.innerHTML =
+      '<a href="https://prod2.lnr.fr/club/brive" target="_blank" rel="noopener noreferrer">' +
+      'Consulter les actualités du CA Brive sur le site officiel Pro D2</a>';
+
+    bloc.appendChild(lien);
+    conteneur.appendChild(bloc);
+    return;
+  }
+
+  actualites.forEach(article => {
+    const bloc = document.createElement("div");
+    bloc.className = "news";
+
+    const lien = document.createElement("a");
+    lien.href = article.url;
+    lien.textContent = article.titre;
+    lien.target = "_blank";
+    lien.rel = "noopener noreferrer";
+
+    bloc.appendChild(lien);
+    conteneur.appendChild(bloc);
+  });
+}
+
+// Initialisation
+afficherClassement();
+afficherMatchs("resultats");
+afficherMatchs("calendrier");
+afficherActualites();
+
+</script>
+
+</body>
+</html>
