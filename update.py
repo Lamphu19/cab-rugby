@@ -147,6 +147,47 @@ def recuperer_calendrier():
         key=lambda m: m["date"] or ""
     )
 
+def fusionner_resultats(resultats_api):
+    with open("historique.json", "r", encoding="utf-8") as f:
+        historique = json.load(f)["resultats"]
+ 
+    # Conserver les résultats historiques
+    matchs = list(historique)
+ 
+    # Éviter les doublons
+    cles = {
+        (m["date"], m["domicile"], m["exterieur"])
+        for m in matchs
+    }
+ 
+    # Ajouter uniquement les nouveaux résultats
+    derniere_date = max(m["date"] for m in historique)
+ 
+    for match in resultats_api:
+        date = match.get("date")
+        cle = (
+            date,
+            match.get("domicile"),
+            match.get("exterieur")
+        )
+ 
+        if (
+            date
+            and date > derniere_date
+            and cle not in cles
+            and match.get("score")
+            and match.get("domicile")
+            and match.get("exterieur")
+        ):
+            matchs.append(match)
+            cles.add(cle)
+ 
+    return sorted(
+        matchs,
+        key=lambda m: m["date"],
+        reverse=True
+    )
+
 
 def main():
     print("Récupération des données Pro D2...")
