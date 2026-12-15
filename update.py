@@ -43,14 +43,13 @@ def recuperer_saison():
 
     saisons = reponse.get("data", [])
 
-    # Saison explicitement marquée comme actuelle
     saison = next(
-        (s for s in saisons if s.get("current")),
+        (s for s in saisons if s.get("name") == "2026-27"),
         None
     )
 
     if not saison:
-        raise RuntimeError("Aucune saison actuelle trouvée")
+        raise RuntimeError("Saison 2026-2027 introuvable")
 
     return saison
 
