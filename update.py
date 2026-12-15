@@ -196,7 +196,7 @@ def main():
     print("Saison :", saison["name"])
 
     classement = recuperer_classement(saison["id"])
-    resultats = recuperer_resultats()
+    resultats = fusionner_resultats(recuperer_resultats())
     calendrier = recuperer_calendrier()
 
     donnees = {
