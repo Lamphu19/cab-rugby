@@ -1,0 +1,667 @@
+{
+  "competition": "Pro D2",
+  "saison": "2025-26",
+  "mise_a_jour": "2026-12-15T09:11:42.124739+00:00",
+  "classement": [
+    {
+      "position": 1,
+      "nom": "Vannes",
+      "mj": 30,
+      "v": 24,
+      "n": 1,
+      "d": 5,
+      "bp": 18,
+      "points": 116,
+      "brive": false
+    },
+    {
+      "position": 2,
+      "nom": "Colomiers",
+      "mj": 30,
+      "v": 21,
+      "n": 0,
+      "d": 9,
+      "bp": 10,
+      "points": 94,
+      "brive": false
+    },
+    {
+      "position": 3,
+      "nom": "Provence Rugby",
+      "mj": 30,
+      "v": 19,
+      "n": 0,
+      "d": 11,
+      "bp": 15,
+      "points": 91,
+      "brive": false
+    },
+    {
+      "position": 4,
+      "nom": "US Oyonnax",
+      "mj": 30,
+      "v": 17,
+      "n": 0,
+      "d": 13,
+      "bp": 18,
+      "points": 86,
+      "brive": false
+    },
+    {
+      "position": 5,
+      "nom": "Valence Romans",
+      "mj": 30,
+      "v": 19,
+      "n": 0,
+      "d": 11,
+      "bp": 8,
+      "points": 84,
+      "brive": false
+    },
+    {
+      "position": 6,
+      "nom": "CA Brive",
+      "mj": 30,
+      "v": 17,
+      "n": 1,
+      "d": 12,
+      "bp": 13,
+      "points": 83,
+      "brive": true
+    },
+    {
+      "position": 7,
+      "nom": "US Dax",
+      "mj": 30,
+      "v": 14,
+      "n": 0,
+      "d": 16,
+      "bp": 13,
+      "points": 69,
+      "brive": false
+    },
+    {
+      "position": 8,
+      "nom": "Agen",
+      "mj": 30,
+      "v": 14,
+      "n": 0,
+      "d": 16,
+      "bp": 12,
+      "points": 68,
+      "brive": false
+    },
+    {
+      "position": 9,
+      "nom": "Grenoble FC",
+      "mj": 30,
+      "v": 14,
+      "n": 0,
+      "d": 16,
+      "bp": 6,
+      "points": 62,
+      "brive": false
+    },
+    {
+      "position": 10,
+      "nom": "Biarritz Olympique",
+      "mj": 30,
+      "v": 12,
+      "n": 1,
+      "d": 17,
+      "bp": 9,
+      "points": 59,
+      "brive": false
+    },
+    {
+      "position": 11,
+      "nom": "Beziers",
+      "mj": 30,
+      "v": 13,
+      "n": 0,
+      "d": 17,
+      "bp": 7,
+      "points": 59,
+      "brive": false
+    },
+    {
+      "position": 12,
+      "nom": "Angouleme",
+      "mj": 28,
+      "v": 12,
+      "n": 0,
+      "d": 16,
+      "bp": 7,
+      "points": 55,
+      "brive": false
+    },
+    {
+      "position": 13,
+      "nom": "Aurillac",
+      "mj": 30,
+      "v": 11,
+      "n": 0,
+      "d": 19,
+      "bp": 9,
+      "points": 53,
+      "brive": false
+    },
+    {
+      "position": 14,
+      "nom": "Nevers",
+      "mj": 29,
+      "v": 11,
+      "n": 1,
+      "d": 17,
+      "bp": 6,
+      "points": 52,
+      "brive": false
+    },
+    {
+      "position": 15,
+      "nom": "Mont-de-Marsan",
+      "mj": 29,
+      "v": 10,
+      "n": 1,
+      "d": 18,
+      "bp": 4,
+      "points": 46,
+      "brive": false
+    },
+    {
+      "position": 16,
+      "nom": "Carcassonne",
+      "mj": 30,
+      "v": 7,
+      "n": 1,
+      "d": 22,
+      "bp": 5,
+      "points": 35,
+      "brive": false
+    }
+  ],
+  "resultats": [],
+  "calendrier": [
+    {
+      "id": "mt_2B5E694",
+      "date": "2026-12-18",
+      "horaire_utc": "2026-12-18T18:30:00Z",
+      "domicile": "US Dax",
+      "exterieur": "Grenoble FC",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_1X4F7P5",
+      "date": "2026-12-18",
+      "horaire_utc": "2026-12-18T18:30:00Z",
+      "domicile": "Nevers",
+      "exterieur": "Provence Rugby",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_3JKY27H",
+      "date": "2026-12-18",
+      "horaire_utc": "2026-12-18T18:30:00Z",
+      "domicile": "US Oyonnax",
+      "exterieur": "Colomiers",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_0C5VHPD",
+      "date": "2026-12-18",
+      "horaire_utc": "2026-12-18T18:30:00Z",
+      "domicile": "Valence Romans",
+      "exterieur": "Agen",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_3MSWS4S",
+      "date": "2026-12-18",
+      "horaire_utc": "2026-12-18T18:30:00Z",
+      "domicile": "Montauban",
+      "exterieur": "Nice",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_2CMYFCH",
+      "date": "2026-12-18",
+      "horaire_utc": "2026-12-18T18:30:00Z",
+      "domicile": "CA Brive",
+      "exterieur": "Angouleme",
+      "score": null,
+      "statut": "scheduled",
+      "brive": true
+    },
+    {
+      "id": "mt_0TR7DBD",
+      "date": "2026-12-18",
+      "horaire_utc": "2026-12-18T18:30:00Z",
+      "domicile": "Aurillac",
+      "exterieur": "Narbonne",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_1VZMFQR",
+      "date": "2026-12-18",
+      "horaire_utc": "2026-12-18T20:00:00Z",
+      "domicile": "Beziers",
+      "exterieur": "Biarritz Olympique",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_3E6TRSS",
+      "date": "2027-01-08",
+      "horaire_utc": "2027-01-08T18:30:00Z",
+      "domicile": "Narbonne",
+      "exterieur": "Montauban",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_2FWGZ1R",
+      "date": "2027-01-08",
+      "horaire_utc": "2027-01-08T18:30:00Z",
+      "domicile": "Colomiers",
+      "exterieur": "CA Brive",
+      "score": null,
+      "statut": "scheduled",
+      "brive": true
+    },
+    {
+      "id": "mt_1ZBZSK4",
+      "date": "2027-01-08",
+      "horaire_utc": "2027-01-08T18:30:00Z",
+      "domicile": "Angouleme",
+      "exterieur": "US Oyonnax",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_35X0920",
+      "date": "2027-01-08",
+      "horaire_utc": "2027-01-08T18:30:00Z",
+      "domicile": "Agen",
+      "exterieur": "Nevers",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_2PDQ8GC",
+      "date": "2027-01-08",
+      "horaire_utc": "2027-01-08T18:30:00Z",
+      "domicile": "Nice",
+      "exterieur": "US Dax",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_0Z767Z8",
+      "date": "2027-01-08",
+      "horaire_utc": "2027-01-08T18:30:00Z",
+      "domicile": "Grenoble FC",
+      "exterieur": "Beziers",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_264HEGM",
+      "date": "2027-01-08",
+      "horaire_utc": "2027-01-08T18:30:00Z",
+      "domicile": "Biarritz Olympique",
+      "exterieur": "Aurillac",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_1PG8WFG",
+      "date": "2027-01-08",
+      "horaire_utc": "2027-01-08T18:30:00Z",
+      "domicile": "Provence Rugby",
+      "exterieur": "Valence Romans",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_2FYW7XW",
+      "date": "2027-01-15",
+      "horaire_utc": "2027-01-15T18:30:00Z",
+      "domicile": "Nevers",
+      "exterieur": "Nice",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_1DMSR9F",
+      "date": "2027-01-15",
+      "horaire_utc": "2027-01-15T18:30:00Z",
+      "domicile": "US Dax",
+      "exterieur": "Angouleme",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_0048JTV",
+      "date": "2027-01-15",
+      "horaire_utc": "2027-01-15T18:30:00Z",
+      "domicile": "Beziers",
+      "exterieur": "Colomiers",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_3Q8029Q",
+      "date": "2027-01-15",
+      "horaire_utc": "2027-01-15T18:30:00Z",
+      "domicile": "US Oyonnax",
+      "exterieur": "Narbonne",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_18A79R3",
+      "date": "2027-01-15",
+      "horaire_utc": "2027-01-15T18:30:00Z",
+      "domicile": "Montauban",
+      "exterieur": "Biarritz Olympique",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_2SDYS6Z",
+      "date": "2027-01-15",
+      "horaire_utc": "2027-01-15T18:30:00Z",
+      "domicile": "CA Brive",
+      "exterieur": "Agen",
+      "score": null,
+      "statut": "scheduled",
+      "brive": true
+    },
+    {
+      "id": "mt_3MFH7RB",
+      "date": "2027-01-15",
+      "horaire_utc": "2027-01-15T18:30:00Z",
+      "domicile": "Aurillac",
+      "exterieur": "Provence Rugby",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_34V8NQ7",
+      "date": "2027-01-15",
+      "horaire_utc": "2027-01-15T18:30:00Z",
+      "domicile": "Valence Romans",
+      "exterieur": "Grenoble FC",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_0WNFYNK",
+      "date": "2027-01-22",
+      "horaire_utc": "2027-01-22T18:30:00Z",
+      "domicile": "Nice",
+      "exterieur": "CA Brive",
+      "score": null,
+      "statut": "scheduled",
+      "brive": true
+    },
+    {
+      "id": "mt_2EN9QDJ",
+      "date": "2027-01-22",
+      "horaire_utc": "2027-01-22T18:30:00Z",
+      "domicile": "Colomiers",
+      "exterieur": "Aurillac",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_044RHYY",
+      "date": "2027-01-22",
+      "horaire_utc": "2027-01-22T18:30:00Z",
+      "domicile": "Angouleme",
+      "exterieur": "Valence Romans",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_0NGB5DT",
+      "date": "2027-01-22",
+      "horaire_utc": "2027-01-22T18:30:00Z",
+      "domicile": "Agen",
+      "exterieur": "Montauban",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_3QEYGW6",
+      "date": "2027-01-22",
+      "horaire_utc": "2027-01-22T18:30:00Z",
+      "domicile": "US Oyonnax",
+      "exterieur": "Beziers",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_0XZZ0B2",
+      "date": "2027-01-22",
+      "horaire_utc": "2027-01-22T18:30:00Z",
+      "domicile": "Narbonne",
+      "exterieur": "US Dax",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_1D5RPWE",
+      "date": "2027-01-22",
+      "horaire_utc": "2027-01-22T18:30:00Z",
+      "domicile": "Biarritz Olympique",
+      "exterieur": "Nevers",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_1TAKSC7",
+      "date": "2027-01-22",
+      "horaire_utc": "2027-01-22T18:30:00Z",
+      "domicile": "Provence Rugby",
+      "exterieur": "Grenoble FC",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_3Y7G5SP",
+      "date": "2027-01-29",
+      "horaire_utc": "2027-01-29T18:30:00Z",
+      "domicile": "Montauban",
+      "exterieur": "Angouleme",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_132VCE1",
+      "date": "2027-01-29",
+      "horaire_utc": "2027-01-29T18:30:00Z",
+      "domicile": "US Dax",
+      "exterieur": "Agen",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_1P6CMFD",
+      "date": "2027-01-29",
+      "horaire_utc": "2027-01-29T18:30:00Z",
+      "domicile": "Beziers",
+      "exterieur": "Provence Rugby",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_3MBT3B9",
+      "date": "2027-01-29",
+      "horaire_utc": "2027-01-29T18:30:00Z",
+      "domicile": "Nevers",
+      "exterieur": "Colomiers",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_2QR8XWN",
+      "date": "2027-01-29",
+      "horaire_utc": "2027-01-29T18:30:00Z",
+      "domicile": "Grenoble FC",
+      "exterieur": "Nice",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_03HQXBH",
+      "date": "2027-01-29",
+      "horaire_utc": "2027-01-29T18:30:00Z",
+      "domicile": "CA Brive",
+      "exterieur": "Narbonne",
+      "score": null,
+      "statut": "scheduled",
+      "brive": true
+    },
+    {
+      "id": "mt_0YKABWX",
+      "date": "2027-01-29",
+      "horaire_utc": "2027-01-29T18:30:00Z",
+      "domicile": "Aurillac",
+      "exterieur": "US Oyonnax",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_2KD2J0A",
+      "date": "2027-01-29",
+      "horaire_utc": "2027-01-29T18:30:00Z",
+      "domicile": "Valence Romans",
+      "exterieur": "Biarritz Olympique",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_00S92T5",
+      "date": "2027-02-12",
+      "horaire_utc": "2027-02-12T18:30:00Z",
+      "domicile": "Nice",
+      "exterieur": "Agen",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_3HTED24",
+      "date": "2027-02-12",
+      "horaire_utc": "2027-02-12T18:30:00Z",
+      "domicile": "Grenoble FC",
+      "exterieur": "CA Brive",
+      "score": null,
+      "statut": "scheduled",
+      "brive": true
+    },
+    {
+      "id": "mt_19W0VKG",
+      "date": "2027-02-12",
+      "horaire_utc": "2027-02-12T18:30:00Z",
+      "domicile": "Aurillac",
+      "exterieur": "Beziers",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_06GHAFC",
+      "date": "2027-02-12",
+      "horaire_utc": "2027-02-12T18:30:00Z",
+      "domicile": "Provence Rugby",
+      "exterieur": "US Dax",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_2CX050R",
+      "date": "2027-02-12",
+      "horaire_utc": "2027-02-12T18:30:00Z",
+      "domicile": "US Oyonnax",
+      "exterieur": "Montauban",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_3D4BGFM",
+      "date": "2027-02-12",
+      "horaire_utc": "2027-02-12T18:30:00Z",
+      "domicile": "Narbonne",
+      "exterieur": "Biarritz Olympique",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_1WKTB10",
+      "date": "2027-02-12",
+      "horaire_utc": "2027-02-12T18:30:00Z",
+      "domicile": "Colomiers",
+      "exterieur": "Valence Romans",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    },
+    {
+      "id": "mt_2MGZZXS",
+      "date": "2027-02-12",
+      "horaire_utc": "2027-02-12T18:30:00Z",
+      "domicile": "Angouleme",
+      "exterieur": "Nevers",
+      "score": null,
+      "statut": "scheduled",
+      "brive": false
+    }
+  ],
+  "actualites": []
+}
