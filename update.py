@@ -194,7 +194,12 @@ def main():
     saison = recuperer_saison()
     print("Saison :", saison["name"])
 
-    classement = recuperer_classement(saison["id"])
+    try:
+        classement = recuperer_classement(saison["id"])
+    except Exception as e:
+        print(f"Classement API indisponible : {e}")
+        classement = []
+
     resultats = fusionner_resultats(recuperer_resultats())
     calendrier = recuperer_calendrier()
 
