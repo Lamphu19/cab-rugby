@@ -1,0 +1,1127 @@
+{
+  "competition": "Pro D2",
+  "saison": "2026-2027",
+  "source": "https://www.rugbyscope.fr/pro-d2/resultats/",
+  "resultats": [
+    {
+      "id": "prod2-2026-27-j14-001",
+      "journee": 14,
+      "date": "2026-12-11",
+      "domicile": "SU Agen",
+      "exterieur": "Stade Aurillacois",
+      "score": "26 - 16",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j14-002",
+      "journee": 14,
+      "date": "2026-12-11",
+      "domicile": "US Dax",
+      "exterieur": "Biarritz Olympique",
+      "score": "29 - 10",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j14-003",
+      "journee": 14,
+      "date": "2026-12-11",
+      "domicile": "Soyaux-Angoulême",
+      "exterieur": "AS Béziers",
+      "score": "45 - 10",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j14-004",
+      "journee": 14,
+      "date": "2026-12-11",
+      "domicile": "FC Grenoble",
+      "exterieur": "USON Nevers",
+      "score": "36 - 16",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j14-005",
+      "journee": 14,
+      "date": "2026-12-11",
+      "domicile": "Nissa Rugby",
+      "exterieur": "Oyonnax Rugby",
+      "score": "16 - 43",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j14-006",
+      "journee": 14,
+      "date": "2026-12-11",
+      "domicile": "Valence-Romans",
+      "exterieur": "RC Narbonne",
+      "score": "46 - 10",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j14-007",
+      "journee": 14,
+      "date": "2026-12-11",
+      "domicile": "Colomiers Rugby",
+      "exterieur": "Montauban",
+      "score": "21 - 26",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j14-008",
+      "journee": 14,
+      "date": "2026-12-10",
+      "domicile": "Provence Rugby",
+      "exterieur": "CA Brive",
+      "score": "48 - 20",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j13-009",
+      "journee": 13,
+      "date": "2026-12-04",
+      "domicile": "RC Narbonne",
+      "exterieur": "SU Agen",
+      "score": "21 - 46",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j13-010",
+      "journee": 13,
+      "date": "2026-12-04",
+      "domicile": "Oyonnax Rugby",
+      "exterieur": "FC Grenoble",
+      "score": "61 - 5",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j13-011",
+      "journee": 13,
+      "date": "2026-12-04",
+      "domicile": "Stade Aurillacois",
+      "exterieur": "Soyaux-Angoulême",
+      "score": "51 - 17",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j13-012",
+      "journee": 13,
+      "date": "2026-12-04",
+      "domicile": "Montauban",
+      "exterieur": "Valence-Romans",
+      "score": "40 - 33",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j13-013",
+      "journee": 13,
+      "date": "2026-12-04",
+      "domicile": "USON Nevers",
+      "exterieur": "US Dax",
+      "score": "53 - 24",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j13-014",
+      "journee": 13,
+      "date": "2026-12-04",
+      "domicile": "Nissa Rugby",
+      "exterieur": "Colomiers Rugby",
+      "score": "39 - 34",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j13-015",
+      "journee": 13,
+      "date": "2026-12-04",
+      "domicile": "AS Béziers",
+      "exterieur": "CA Brive",
+      "score": "8 - 17",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j13-016",
+      "journee": 13,
+      "date": "2026-12-03",
+      "domicile": "Biarritz Olympique",
+      "exterieur": "Provence Rugby",
+      "score": "36 - 13",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j12-017",
+      "journee": 12,
+      "date": "2026-11-27",
+      "domicile": "Provence Rugby",
+      "exterieur": "Montauban",
+      "score": "48 - 18",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j12-018",
+      "journee": 12,
+      "date": "2026-11-27",
+      "domicile": "RC Narbonne",
+      "exterieur": "FC Grenoble",
+      "score": "25 - 41",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j12-019",
+      "journee": 12,
+      "date": "2026-11-27",
+      "domicile": "SU Agen",
+      "exterieur": "AS Béziers",
+      "score": "55 - 18",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j12-020",
+      "journee": 12,
+      "date": "2026-11-27",
+      "domicile": "Soyaux-Angoulême",
+      "exterieur": "Nissa Rugby",
+      "score": "36 - 21",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j12-021",
+      "journee": 12,
+      "date": "2026-11-27",
+      "domicile": "Colomiers Rugby",
+      "exterieur": "USON Nevers",
+      "score": "42 - 31",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j12-022",
+      "journee": 12,
+      "date": "2026-11-27",
+      "domicile": "Valence-Romans",
+      "exterieur": "Stade Aurillacois",
+      "score": "64 - 26",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j12-023",
+      "journee": 12,
+      "date": "2026-11-27",
+      "domicile": "US Dax",
+      "exterieur": "Oyonnax Rugby",
+      "score": "6 - 29",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j12-024",
+      "journee": 12,
+      "date": "2026-11-26",
+      "domicile": "CA Brive",
+      "exterieur": "Biarritz Olympique",
+      "score": "64 - 26",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j11-025",
+      "journee": 11,
+      "date": "2026-11-20",
+      "domicile": "Biarritz Olympique",
+      "exterieur": "RC Narbonne",
+      "score": "31 - 30",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j11-026",
+      "journee": 11,
+      "date": "2026-11-20",
+      "domicile": "Oyonnax Rugby",
+      "exterieur": "CA Brive",
+      "score": "32 - 22",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j11-027",
+      "journee": 11,
+      "date": "2026-11-20",
+      "domicile": "Stade Aurillacois",
+      "exterieur": "Colomiers Rugby",
+      "score": "43 - 19",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j11-028",
+      "journee": 11,
+      "date": "2026-11-20",
+      "domicile": "AS Béziers",
+      "exterieur": "US Dax",
+      "score": "12 - 17",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j11-029",
+      "journee": 11,
+      "date": "2026-11-20",
+      "domicile": "USON Nevers",
+      "exterieur": "Soyaux-Angoulême",
+      "score": "34 - 18",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j11-030",
+      "journee": 11,
+      "date": "2026-11-20",
+      "domicile": "Nissa Rugby",
+      "exterieur": "Valence-Romans",
+      "score": "35 - 37",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j11-031",
+      "journee": 11,
+      "date": "2026-11-20",
+      "domicile": "Montauban",
+      "exterieur": "SU Agen",
+      "score": "16 - 15",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j11-032",
+      "journee": 11,
+      "date": "2026-11-19",
+      "domicile": "FC Grenoble",
+      "exterieur": "Provence Rugby",
+      "score": "41 - 30",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j10-033",
+      "journee": 10,
+      "date": "2026-11-06",
+      "domicile": "Provence Rugby",
+      "exterieur": "Oyonnax Rugby",
+      "score": "32 - 23",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j10-034",
+      "journee": 10,
+      "date": "2026-11-06",
+      "domicile": "Soyaux-Angoulême",
+      "exterieur": "FC Grenoble",
+      "score": "30 - 24",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j10-035",
+      "journee": 10,
+      "date": "2026-11-06",
+      "domicile": "Stade Aurillacois",
+      "exterieur": "Montauban",
+      "score": "60 - 8",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j10-036",
+      "journee": 10,
+      "date": "2026-11-06",
+      "domicile": "Colomiers Rugby",
+      "exterieur": "AS Béziers",
+      "score": "53 - 19",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j10-037",
+      "journee": 10,
+      "date": "2026-11-06",
+      "domicile": "RC Narbonne",
+      "exterieur": "Nissa Rugby",
+      "score": "26 - 29",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j10-038",
+      "journee": 10,
+      "date": "2026-11-06",
+      "domicile": "Valence-Romans",
+      "exterieur": "USON Nevers",
+      "score": "46 - 12",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j10-039",
+      "journee": 10,
+      "date": "2026-11-06",
+      "domicile": "CA Brive",
+      "exterieur": "US Dax",
+      "score": "71 - 28",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j10-040",
+      "journee": 10,
+      "date": "2026-11-05",
+      "domicile": "SU Agen",
+      "exterieur": "Biarritz Olympique",
+      "score": "52 - 17",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j09-041",
+      "journee": 9,
+      "date": "2026-10-30",
+      "domicile": "Biarritz Olympique",
+      "exterieur": "Valence-Romans",
+      "score": "34 - 30",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j09-042",
+      "journee": 9,
+      "date": "2026-10-30",
+      "domicile": "USON Nevers",
+      "exterieur": "CA Brive",
+      "score": "12 - 33",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j09-043",
+      "journee": 9,
+      "date": "2026-10-30",
+      "domicile": "AS Béziers",
+      "exterieur": "FC Grenoble",
+      "score": "25 - 27",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j09-044",
+      "journee": 9,
+      "date": "2026-10-30",
+      "domicile": "Montauban",
+      "exterieur": "RC Narbonne",
+      "score": "33 - 28",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j09-045",
+      "journee": 9,
+      "date": "2026-10-30",
+      "domicile": "Nissa Rugby",
+      "exterieur": "Stade Aurillacois",
+      "score": "29 - 20",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j09-046",
+      "journee": 9,
+      "date": "2026-10-30",
+      "domicile": "Oyonnax Rugby",
+      "exterieur": "Soyaux-Angoulême",
+      "score": "22 - 13",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j09-047",
+      "journee": 9,
+      "date": "2026-10-30",
+      "domicile": "Colomiers Rugby",
+      "exterieur": "SU Agen",
+      "score": "37 - 19",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j09-048",
+      "journee": 9,
+      "date": "2026-10-29",
+      "domicile": "US Dax",
+      "exterieur": "Provence Rugby",
+      "score": "16 - 16",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j08-049",
+      "journee": 8,
+      "date": "2026-10-23",
+      "domicile": "Provence Rugby",
+      "exterieur": "AS Béziers",
+      "score": "54 - 3",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j08-050",
+      "journee": 8,
+      "date": "2026-10-23",
+      "domicile": "FC Grenoble",
+      "exterieur": "Biarritz Olympique",
+      "score": "24 - 10",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j08-051",
+      "journee": 8,
+      "date": "2026-10-23",
+      "domicile": "SU Agen",
+      "exterieur": "Nissa Rugby",
+      "score": "28 - 24",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j08-052",
+      "journee": 8,
+      "date": "2026-10-23",
+      "domicile": "Soyaux-Angoulême",
+      "exterieur": "US Dax",
+      "score": "49 - 7",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j08-053",
+      "journee": 8,
+      "date": "2026-10-23",
+      "domicile": "Stade Aurillacois",
+      "exterieur": "USON Nevers",
+      "score": "41 - 16",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j08-054",
+      "journee": 8,
+      "date": "2026-10-23",
+      "domicile": "Valence-Romans",
+      "exterieur": "Colomiers Rugby",
+      "score": "28 - 23",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j08-055",
+      "journee": 8,
+      "date": "2026-10-23",
+      "domicile": "RC Narbonne",
+      "exterieur": "CA Brive",
+      "score": "34 - 26",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j08-056",
+      "journee": 8,
+      "date": "2026-10-22",
+      "domicile": "Montauban",
+      "exterieur": "Oyonnax Rugby",
+      "score": "24 - 23",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j07-057",
+      "journee": 7,
+      "date": "2026-10-17",
+      "domicile": "CA Brive",
+      "exterieur": "FC Grenoble",
+      "score": "14 - 26",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j07-058",
+      "journee": 7,
+      "date": "2026-10-16",
+      "domicile": "Biarritz Olympique",
+      "exterieur": "Soyaux-Angoulême",
+      "score": "27 - 27",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j07-059",
+      "journee": 7,
+      "date": "2026-10-16",
+      "domicile": "USON Nevers",
+      "exterieur": "SU Agen",
+      "score": "7 - 38",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j07-060",
+      "journee": 7,
+      "date": "2026-10-16",
+      "domicile": "AS Béziers",
+      "exterieur": "Stade Aurillacois",
+      "score": "24 - 25",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j07-061",
+      "journee": 7,
+      "date": "2026-10-16",
+      "domicile": "Colomiers Rugby",
+      "exterieur": "RC Narbonne",
+      "score": "49 - 28",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j07-062",
+      "journee": 7,
+      "date": "2026-10-16",
+      "domicile": "US Dax",
+      "exterieur": "Montauban",
+      "score": "54 - 28",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j07-063",
+      "journee": 7,
+      "date": "2026-10-16",
+      "domicile": "Nissa Rugby",
+      "exterieur": "Provence Rugby",
+      "score": "24 - 34",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j07-064",
+      "journee": 7,
+      "date": "2026-10-16",
+      "domicile": "Oyonnax Rugby",
+      "exterieur": "Valence-Romans",
+      "score": "51 - 25",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j06-065",
+      "journee": 6,
+      "date": "2026-10-09",
+      "domicile": "Stade Aurillacois",
+      "exterieur": "Biarritz Olympique",
+      "score": "52 - 33",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j06-066",
+      "journee": 6,
+      "date": "2026-10-09",
+      "domicile": "FC Grenoble",
+      "exterieur": "Colomiers Rugby",
+      "score": "23 - 20",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j06-067",
+      "journee": 6,
+      "date": "2026-10-09",
+      "domicile": "SU Agen",
+      "exterieur": "US Dax",
+      "score": "49 - 30",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j06-068",
+      "journee": 6,
+      "date": "2026-10-09",
+      "domicile": "RC Narbonne",
+      "exterieur": "Oyonnax Rugby",
+      "score": "14 - 57",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j06-069",
+      "journee": 6,
+      "date": "2026-10-09",
+      "domicile": "Nissa Rugby",
+      "exterieur": "USON Nevers",
+      "score": "32 - 17",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j06-070",
+      "journee": 6,
+      "date": "2026-10-09",
+      "domicile": "Valence-Romans",
+      "exterieur": "AS Béziers",
+      "score": "47 - 20",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j06-071",
+      "journee": 6,
+      "date": "2026-10-09",
+      "domicile": "Soyaux-Angoulême",
+      "exterieur": "Provence Rugby",
+      "score": "26 - 28",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j06-072",
+      "journee": 6,
+      "date": "2026-10-08",
+      "domicile": "Montauban",
+      "exterieur": "CA Brive",
+      "score": "32 - 24",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j05-073",
+      "journee": 5,
+      "date": "2026-09-25",
+      "domicile": "FC Grenoble",
+      "exterieur": "Valence-Romans",
+      "score": "20 - 17",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j05-074",
+      "journee": 5,
+      "date": "2026-09-25",
+      "domicile": "Provence Rugby",
+      "exterieur": "Stade Aurillacois",
+      "score": "24 - 20",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j05-075",
+      "journee": 5,
+      "date": "2026-09-25",
+      "domicile": "Soyaux-Angoulême",
+      "exterieur": "SU Agen",
+      "score": "36 - 22",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j05-076",
+      "journee": 5,
+      "date": "2026-09-25",
+      "domicile": "Biarritz Olympique",
+      "exterieur": "Montauban",
+      "score": "32 - 20",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j05-077",
+      "journee": 5,
+      "date": "2026-09-25",
+      "domicile": "US Dax",
+      "exterieur": "Nissa Rugby",
+      "score": "45 - 17",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j05-078",
+      "journee": 5,
+      "date": "2026-09-25",
+      "domicile": "Oyonnax Rugby",
+      "exterieur": "USON Nevers",
+      "score": "56 - 35",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j05-079",
+      "journee": 5,
+      "date": "2026-09-25",
+      "domicile": "AS Béziers",
+      "exterieur": "RC Narbonne",
+      "score": "34 - 24",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j05-080",
+      "journee": 5,
+      "date": "2026-09-24",
+      "domicile": "CA Brive",
+      "exterieur": "Colomiers Rugby",
+      "score": "41 - 26",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j04-081",
+      "journee": 4,
+      "date": "2026-09-18",
+      "domicile": "SU Agen",
+      "exterieur": "Oyonnax Rugby",
+      "score": "17 - 19",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j04-082",
+      "journee": 4,
+      "date": "2026-09-18",
+      "domicile": "Colomiers Rugby",
+      "exterieur": "US Dax",
+      "score": "66 - 21",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j04-083",
+      "journee": 4,
+      "date": "2026-09-18",
+      "domicile": "Montauban",
+      "exterieur": "AS Béziers",
+      "score": "50 - 21",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j04-084",
+      "journee": 4,
+      "date": "2026-09-18",
+      "domicile": "RC Narbonne",
+      "exterieur": "Soyaux-Angoulême",
+      "score": "31 - 26",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j04-085",
+      "journee": 4,
+      "date": "2026-09-18",
+      "domicile": "USON Nevers",
+      "exterieur": "Biarritz Olympique",
+      "score": "20 - 22",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j04-086",
+      "journee": 4,
+      "date": "2026-09-18",
+      "domicile": "Valence-Romans",
+      "exterieur": "Provence Rugby",
+      "score": "23 - 27",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j04-087",
+      "journee": 4,
+      "date": "2026-09-18",
+      "domicile": "Nissa Rugby",
+      "exterieur": "FC Grenoble",
+      "score": "33 - 37",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j04-088",
+      "journee": 4,
+      "date": "2026-09-17",
+      "domicile": "Stade Aurillacois",
+      "exterieur": "CA Brive",
+      "score": "28 - 29",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j03-089",
+      "journee": 3,
+      "date": "2026-09-11",
+      "domicile": "FC Grenoble",
+      "exterieur": "SU Agen",
+      "score": "33 - 39",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j03-090",
+      "journee": 3,
+      "date": "2026-09-11",
+      "domicile": "Provence Rugby",
+      "exterieur": "RC Narbonne",
+      "score": "47 - 42",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j03-091",
+      "journee": 3,
+      "date": "2026-09-11",
+      "domicile": "AS Béziers",
+      "exterieur": "USON Nevers",
+      "score": "21 - 20",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j03-092",
+      "journee": 3,
+      "date": "2026-09-11",
+      "domicile": "CA Brive",
+      "exterieur": "Nissa Rugby",
+      "score": "38 - 17",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j03-093",
+      "journee": 3,
+      "date": "2026-09-11",
+      "domicile": "US Dax",
+      "exterieur": "Valence-Romans",
+      "score": "27 - 20",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j03-094",
+      "journee": 3,
+      "date": "2026-09-11",
+      "domicile": "Oyonnax Rugby",
+      "exterieur": "Stade Aurillacois",
+      "score": "52 - 17",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j03-095",
+      "journee": 3,
+      "date": "2026-09-11",
+      "domicile": "Soyaux-Angoulême",
+      "exterieur": "Montauban",
+      "score": "45 - 7",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j03-096",
+      "journee": 3,
+      "date": "2026-09-10",
+      "domicile": "Biarritz Olympique",
+      "exterieur": "Colomiers Rugby",
+      "score": "38 - 20",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j02-097",
+      "journee": 2,
+      "date": "2026-09-04",
+      "domicile": "SU Agen",
+      "exterieur": "CA Brive",
+      "score": "14 - 37",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j02-098",
+      "journee": 2,
+      "date": "2026-09-04",
+      "domicile": "Stade Aurillacois",
+      "exterieur": "US Dax",
+      "score": "65 - 35",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j02-099",
+      "journee": 2,
+      "date": "2026-09-04",
+      "domicile": "RC Narbonne",
+      "exterieur": "USON Nevers",
+      "score": "28 - 26",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j02-100",
+      "journee": 2,
+      "date": "2026-09-04",
+      "domicile": "Nissa Rugby",
+      "exterieur": "AS Béziers",
+      "score": "43 - 6",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j02-101",
+      "journee": 2,
+      "date": "2026-09-04",
+      "domicile": "Oyonnax Rugby",
+      "exterieur": "Biarritz Olympique",
+      "score": "47 - 25",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j02-102",
+      "journee": 2,
+      "date": "2026-09-04",
+      "domicile": "Valence-Romans",
+      "exterieur": "Soyaux-Angoulême",
+      "score": "39 - 22",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j02-103",
+      "journee": 2,
+      "date": "2026-09-04",
+      "domicile": "Montauban",
+      "exterieur": "FC Grenoble",
+      "score": "20 - 17",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j02-104",
+      "journee": 2,
+      "date": "2026-09-03",
+      "domicile": "Colomiers Rugby",
+      "exterieur": "Provence Rugby",
+      "score": "13 - 18",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j01-105",
+      "journee": 1,
+      "date": "2026-08-28",
+      "domicile": "CA Brive",
+      "exterieur": "Valence-Romans",
+      "score": "23 - 21",
+      "statut": "finished",
+      "brive": true
+    },
+    {
+      "id": "prod2-2026-27-j01-106",
+      "journee": 1,
+      "date": "2026-08-27",
+      "domicile": "Provence Rugby",
+      "exterieur": "SU Agen",
+      "score": "44 - 10",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j01-107",
+      "journee": 1,
+      "date": "2026-08-27",
+      "domicile": "Soyaux-Angoulême",
+      "exterieur": "Colomiers Rugby",
+      "score": "38 - 26",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j01-108",
+      "journee": 1,
+      "date": "2026-08-27",
+      "domicile": "AS Béziers",
+      "exterieur": "Oyonnax Rugby",
+      "score": "21 - 31",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j01-109",
+      "journee": 1,
+      "date": "2026-08-27",
+      "domicile": "US Dax",
+      "exterieur": "RC Narbonne",
+      "score": "57 - 19",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j01-110",
+      "journee": 1,
+      "date": "2026-08-27",
+      "domicile": "FC Grenoble",
+      "exterieur": "Stade Aurillacois",
+      "score": "57 - 33",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j01-111",
+      "journee": 1,
+      "date": "2026-08-27",
+      "domicile": "USON Nevers",
+      "exterieur": "Montauban",
+      "score": "21 - 25",
+      "statut": "finished",
+      "brive": false
+    },
+    {
+      "id": "prod2-2026-27-j01-112",
+      "journee": 1,
+      "date": "2026-08-27",
+      "domicile": "Biarritz Olympique",
+      "exterieur": "Nissa Rugby",
+      "score": "36 - 5",
+      "statut": "finished",
+      "brive": false
+    }
+  ]
+}
