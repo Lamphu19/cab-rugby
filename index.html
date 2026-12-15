@@ -285,7 +285,10 @@ function afficherClassement() {
 
 // Résultats et calendrier
 function afficherMatchs(type) {
-  const donnees = type === "resultats" ? resultats : calendrier;
+  const donnees = type === "resultats"
+  ? resultats.filter(m => m.score !== null && m.score !== undefined)
+  : calendrier;
+
 
   const filtre = document.getElementById(
     type === "resultats" ? "filtreResultats" : "filtreCalendrier"
