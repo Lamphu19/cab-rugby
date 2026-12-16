@@ -194,11 +194,13 @@ def main():
     saison = recuperer_saison()
     print("Saison :", saison["name"])
 
-    try:
-        classement = recuperer_classement(saison["id"])
-    except Exception as e:
-        print(f"Classement API indisponible : {e}")
-        classement = []
+with open("classement.json", "r", encoding="utf-8") as f:
+    classement_officiel = json.load(f)
+ 
+classement = classement_officiel["classement"]
+ 
+print("Classement officiel chargé :", len(classement), "équipes")
+
 
     resultats = fusionner_resultats(recuperer_resultats())
     calendrier = recuperer_calendrier()
