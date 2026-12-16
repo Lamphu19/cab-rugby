@@ -194,23 +194,24 @@ def main():
     saison = recuperer_saison()
     print("Saison :", saison["name"])
 
-with open("classement.json", "r", encoding="utf-8") as f:
-    classement_officiel = json.load(f)
- 
-classement = classement_officiel["classement"]
- 
-print("Classement officiel chargé :", len(classement), "équipes")
+    # Classement officiel 2026-2027
+    with open("classement.json", "r", encoding="utf-8") as f:
+        classement_officiel = json.load(f)
 
+    classement = classement_officiel["classement"]
+    print("Classement officiel chargé :", len(classement), "équipes")
 
+    # Résultats avec historique
     resultats = fusionner_resultats(recuperer_resultats())
+
+    # Matchs à venir
     calendrier = recuperer_calendrier()
 
+    # Génération des données
     donnees = {
         "competition": "Pro D2",
-        "saison": saison["name"],
-        "mise_a_jour": datetime.now(
-            timezone.utc
-        ).isoformat(),
+        "saison": classement_officiel["saison"],
+        "mise_a_jour": datetime.now(timezone.utc).isoformat(),
         "classement": classement,
         "resultats": resultats,
         "calendrier": calendrier,
