@@ -1,8 +1,185 @@
 {
   "competition": "Pro D2",
-  "saison": "2026-27",
-  "mise_a_jour": "2026-12-15T09:39:01.530840+00:00",
-  "classement": [],
+  "saison": "2026-2027",
+  "mise_a_jour": "2026-12-16T13:01:38.414408+00:00",
+  "classement": [
+    {
+      "position": 1,
+      "nom": "Oyonnax Rugby",
+      "mj": 14,
+      "v": 12,
+      "n": 0,
+      "d": 2,
+      "bp": 9,
+      "points": 57,
+      "brive": false
+    },
+    {
+      "position": 2,
+      "nom": "Provence Rugby",
+      "mj": 14,
+      "v": 11,
+      "n": 1,
+      "d": 2,
+      "bp": 5,
+      "points": 51,
+      "brive": false
+    },
+    {
+      "position": 3,
+      "nom": "FC Grenoble Rugby",
+      "mj": 14,
+      "v": 10,
+      "n": 0,
+      "d": 4,
+      "bp": 4,
+      "points": 44,
+      "brive": false
+    },
+    {
+      "position": 4,
+      "nom": "CA Brive",
+      "mj": 14,
+      "v": 9,
+      "n": 0,
+      "d": 5,
+      "bp": 4,
+      "points": 40,
+      "brive": true
+    },
+    {
+      "position": 5,
+      "nom": "SU Agen",
+      "mj": 14,
+      "v": 8,
+      "n": 0,
+      "d": 6,
+      "bp": 7,
+      "points": 39,
+      "brive": false
+    },
+    {
+      "position": 6,
+      "nom": "US Montauban",
+      "mj": 14,
+      "v": 9,
+      "n": 0,
+      "d": 5,
+      "bp": 1,
+      "points": 37,
+      "brive": false
+    },
+    {
+      "position": 7,
+      "nom": "Valence Romans",
+      "mj": 14,
+      "v": 7,
+      "n": 0,
+      "d": 7,
+      "bp": 9,
+      "points": 37,
+      "brive": false
+    },
+    {
+      "position": 8,
+      "nom": "Stade Aurillacois",
+      "mj": 14,
+      "v": 7,
+      "n": 0,
+      "d": 7,
+      "bp": 8,
+      "points": 36,
+      "brive": false
+    },
+    {
+      "position": 9,
+      "nom": "Soyaux-Angoulême XV",
+      "mj": 14,
+      "v": 7,
+      "n": 1,
+      "d": 6,
+      "bp": 5,
+      "points": 35,
+      "brive": false
+    },
+    {
+      "position": 10,
+      "nom": "Biarritz Olympique PB",
+      "mj": 14,
+      "v": 7,
+      "n": 1,
+      "d": 6,
+      "bp": 3,
+      "points": 33,
+      "brive": false
+    },
+    {
+      "position": 11,
+      "nom": "US Dax",
+      "mj": 14,
+      "v": 6,
+      "n": 1,
+      "d": 7,
+      "bp": 4,
+      "points": 30,
+      "brive": false
+    },
+    {
+      "position": 12,
+      "nom": "Colomiers Rugby",
+      "mj": 14,
+      "v": 5,
+      "n": 0,
+      "d": 9,
+      "bp": 9,
+      "points": 29,
+      "brive": false
+    },
+    {
+      "position": 13,
+      "nom": "Nissa Rugby",
+      "mj": 14,
+      "v": 5,
+      "n": 0,
+      "d": 9,
+      "bp": 5,
+      "points": 25,
+      "brive": false
+    },
+    {
+      "position": 14,
+      "nom": "RC Narbonnais",
+      "mj": 14,
+      "v": 3,
+      "n": 0,
+      "d": 11,
+      "bp": 4,
+      "points": 16,
+      "brive": false
+    },
+    {
+      "position": 15,
+      "nom": "USON Nevers",
+      "mj": 14,
+      "v": 2,
+      "n": 0,
+      "d": 12,
+      "bp": 6,
+      "points": 14,
+      "brive": false
+    },
+    {
+      "position": 16,
+      "nom": "AS Béziers Hérault",
+      "mj": 14,
+      "v": 2,
+      "n": 0,
+      "d": 12,
+      "bp": 3,
+      "points": 11,
+      "brive": false
+    }
+  ],
   "resultats": [
     {
       "id": "prod2-2026-27-j14-001",
